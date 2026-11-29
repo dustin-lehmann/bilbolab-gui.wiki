@@ -18,7 +18,7 @@ pip install git+https://github.com/dustin-lehmann/bilbolab-gui.git
 | [Getting started](Getting-Started) | install, the first page, how a GUI is structured |
 | [Widgets](Widgets) | everything there is to put on a page |
 | [Layout](Layout) | the grid, and Stack, Tabs, Collapsible and Grid nodes |
-| [Callbacks and bindings](Callbacks-and-Bindings) | connecting widgets to your program |
+| [Callbacks, events and bindings](Callbacks-and-Bindings) | connecting widgets to your program; waiting for what happens |
 | [Terminal and commands](Terminal-and-Commands) | your own command line in the page |
 | [Phone and tablet app](Phone-and-Tablet-App) | the touch version, with commands to tap |
 | [Plots, map and 3D](Plots-Map-and-3D) | realtime plot, line plot, 2D map, 3D scene |

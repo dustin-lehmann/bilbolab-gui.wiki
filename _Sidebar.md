@@ -4,7 +4,7 @@
 - [Getting started](Getting-Started)
 - [Widgets](Widgets)
 - [Layout](Layout)
-- [Callbacks and bindings](Callbacks-and-Bindings)
+- [Callbacks, events and bindings](Callbacks-and-Bindings)
 - [Terminal and commands](Terminal-and-Commands)
 - [Phone and tablet app](Phone-and-Tablet-App)
 - [Plots, map and 3D](Plots-Map-and-3D)

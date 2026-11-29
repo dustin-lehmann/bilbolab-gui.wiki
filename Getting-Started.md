@@ -98,4 +98,4 @@ running.
 
 - [Widgets](Widgets): what there is to put on a page
 - [Layout](Layout): arranging them
-- [Callbacks and bindings](Callbacks-and-Bindings): connecting them to your program
+- [Callbacks, events and bindings](Callbacks-and-Bindings): connecting them to your program
