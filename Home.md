@@ -2,7 +2,7 @@
 
 A web GUI for robots, experiments and lab setups, written and driven entirely from Python.
 
-![The showcase](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/showcase-mission.jpg)
+![The showcase](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/demo.gif)
 
 You describe pages in Python: widgets on a grid, callbacks for what the person does, values you set from your
 own loop. The package serves the page and keeps the browser in sync. It works on a desktop, a tablet or a phone.
