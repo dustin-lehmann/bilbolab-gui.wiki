@@ -1,5 +1,8 @@
 # Widgets
 
+An overview by kind. Every widget with all its options, defaults, callbacks, methods and an animation is in the
+**[Widget reference](Widget-Reference)**.
+
 Every widget is imported from `bilbolab_gui.widgets`. The showcase has a page per kind where each can be tried:
 
 ```bash
@@ -96,4 +99,4 @@ table.callbacks.applied.register(lambda changes, *a, **kw: print(changes))
 
 ## Plots, map and 3D
 
-See [Plots, map and 3D](Plots-Map-and-3D.md).
+See [Plots, map and 3D](Plots-Map-and-3D).

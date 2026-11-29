@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Getting started](Getting-Started)
 - [Widgets](Widgets)
+- [Widget reference](Widget-Reference)
 - [Layout](Layout)
 - [Callbacks, events and bindings](Callbacks-and-Bindings)
 - [Terminal and commands](Terminal-and-Commands)
