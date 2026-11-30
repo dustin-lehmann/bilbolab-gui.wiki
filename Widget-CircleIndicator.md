@@ -1,6 +1,6 @@
 # CircleIndicator
 
-![CircleIndicator](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets/CircleIndicator.gif)
+![CircleIndicator](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets/CircleIndicator.gif?v=1e0cd236)
 
 A colored circle used as a status lamp, which can blink continuously or flash once.
 
@@ -51,7 +51,7 @@ Register a function with `widget.callbacks.<name>.register(f)`, or wait for the 
 
 | Name | When | Arguments |
 |---|---|---|
-| `first_built` | — | — |
+| `first_built` | Once, when a browser shows the widget for the first time (it is built while visible). | No arguments. |
 
 ## Methods and properties
 
@@ -61,7 +61,7 @@ Register a function with `widget.callbacks.<name>.register(f)`, or wait for the 
 
 ## Good to know
 
-- The diameter is computed from the element size at configure time and recomputed on window resize; if built while hidden it may start at size 0 until a resize or config update.
+- The diameter follows the cell size, also when the widget was built while hidden.
 - To change color/blinking at runtime call updateConfig(color=..., blinking=...); there are no dedicated properties.
 
 ---

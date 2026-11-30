@@ -4,7 +4,7 @@ The desktop page has a terminal at the bottom. It shows what your program prints
 define in Python. The same commands appear in the [phone and tablet app](Phone-and-Tablet-App) as a list
 to tap.
 
-![The terminal: output, the hints row, and the input line with the current set](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/terminal-output.png)
+![The terminal: output, the hints row, and the input line with the current set](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/terminal-output.png?v=71bd746b)
 
 From top to bottom: the output, a row of hints (what can be typed next) with the buttons of the terminal on
 the right, and the input line. The orange badges in front of the input show the set you are in, here
@@ -152,7 +152,7 @@ name that does not exist.
 
 ## Help while typing
 
-![Hints for the arguments of a command](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/terminal-arguments.png)
+![Hints for the arguments of a command](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/terminal-arguments.png?v=76085b99)
 
 - The **hints row** shows what fits next: sets in orange and commands in blue, then the arguments of the
   command you are typing, green for those that are needed and grey for optional ones. A click on a hint
@@ -183,11 +183,11 @@ The folder button lists every set and command with its arguments and description
 them. A click on a command writes it into the input line with the path from where you are; a click on a set
 name goes there.
 
-![The command browser](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/terminal-browser.png)
+![The command browser](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/terminal-browser.png?v=4ab2dc50)
 
 ### The help
 
-![The help of the terminal](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/terminal-help.png)
+![The help of the terminal](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/terminal-help.png?v=a74fd282)
 
 ## A complete example
 

@@ -42,7 +42,7 @@ keep them short or hand the work over.
 An event is something that happens and that a program can wait for. Every widget has one event per callback,
 under the same name: `button.callbacks.click` and `button.events.click`.
 
-![A procedure that waits for the person at each step](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/events.png)
+![A procedure that waits for the person at each step](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/events.png?v=f0df4d13)
 
 ### Waiting
 

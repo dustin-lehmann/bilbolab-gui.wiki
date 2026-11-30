@@ -1,6 +1,6 @@
 # ParameterTable
 
-![ParameterTable](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets/ParameterTable.gif)
+![ParameterTable](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets/ParameterTable.gif?v=2379ee6d)
 
 An editor for a set of parameters built from a dataclass, any object or a dict: one row per field with a number/text input, checkbox or select, plus a footer with status text, Revert and Apply. Edits are collected and only written to the target on Apply.
 

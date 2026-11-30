@@ -1,6 +1,6 @@
 # InternetIndicator
 
-![InternetIndicator](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets/InternetIndicator.gif)
+![InternetIndicator](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets/InternetIndicator.gif?v=b727d15b)
 
 A globe icon that shows whether an internet connection is available; crossed out when not.
 
@@ -48,7 +48,7 @@ Register a function with `widget.callbacks.<name>.register(f)`, or wait for the 
 
 | Name | When | Arguments |
 |---|---|---|
-| `first_built` | — | — |
+| `first_built` | Once, when a browser shows the widget for the first time (it is built while visible). | No arguments. |
 
 ## Methods and properties
 

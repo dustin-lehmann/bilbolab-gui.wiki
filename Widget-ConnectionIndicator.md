@@ -1,6 +1,6 @@
 # ConnectionIndicator
 
-![ConnectionIndicator](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets/ConnectionIndicator.gif)
+![ConnectionIndicator](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets/ConnectionIndicator.gif?v=a8a0af74)
 
 Three signal bars that show a connection quality of low, medium or high.
 
@@ -49,7 +49,7 @@ Register a function with `widget.callbacks.<name>.register(f)`, or wait for the 
 
 | Name | When | Arguments |
 |---|---|---|
-| `first_built` | — | — |
+| `first_built` | Once, when a browser shows the widget for the first time (it is built while visible). | No arguments. |
 
 ## Methods and properties
 

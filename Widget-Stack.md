@@ -1,6 +1,6 @@
 # Stack
 
-![Stack](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets/Stack.gif)
+![Stack](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets/Stack.gif?v=853d9058)
 
 A layout node that lines its children up in a column or a row, each with a fixed size in px or a share of the remaining space.
 

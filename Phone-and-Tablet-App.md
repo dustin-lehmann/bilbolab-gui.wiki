@@ -3,7 +3,7 @@
 `App` is the touch version: instead of categories and pages on a large grid it has **folders** of **pages**
 on a small grid (6 by 2 cells by default), a bar with home and back, and a terminal.
 
-![The app](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/app.jpg)
+![The app](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/app.jpg?v=065c269d)
 
 ```python
 import time

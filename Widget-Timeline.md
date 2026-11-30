@@ -1,6 +1,6 @@
 # Timeline
 
-![Timeline](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets/Timeline.gif)
+![Timeline](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets/Timeline.gif?v=85f2051f)
 
 A horizontal time strip that scrolls with time and shows single events as markers and phases as bars, with 'now' at the right edge. Meant to mark what happened when during an experiment.
 
@@ -58,7 +58,7 @@ Register a function with `widget.callbacks.<name>.register(f)`, or wait for the 
 ## Good to know
 
 - Only one phase can be open at a time; start_phase() closes the previous one.
-- Items that scrolled out on the left are removed from the browser, but Python keeps them (up to max_items) and re-sends them on reload, where they are discarded again.
+- Python drops items that left the time window, as the browser does.
 - The frontend corrects for clock differences using the backend time sent with each item.
 
 ---

@@ -22,7 +22,7 @@ speed.set_value(robot.speed)        # in your loop
 target.set_value(robot.target_speed)
 ```
 
-![Plots](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets-plots.jpg)
+![Plots](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets-plots.jpg?v=187f33b7)
 
 ## Line plot
 
@@ -62,7 +62,7 @@ the_map.events.double_click.on(lambda data, *a, **kw: go_to(data['x'], data['y']
 Objects: `Point`, `Line`, `Circle`, `Ellipse`, `Rectangle`, `Agent`, `VisionAgent` (an agent with a field of
 view), `CoordinateSystem`, and `MapObjectGroup` to show and hide several at once.
 
-![Map](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/showcase-mission.jpg)
+![Map](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/showcase-mission.jpg?v=d9b0a7ea)
 
 ## 3D scene
 
@@ -90,6 +90,6 @@ robot.set_state(x=0.4, y=0.1, theta=0.05, psi=0.3)      # in your loop
 scene.callbacks.floor_doubleclick.register(lambda x, y, *a, **kw: go_to(x, y))
 ```
 
-![3D](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/showcase-drive.jpg)
+![3D](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/showcase-drive.jpg?v=8dcfe3e5)
 
 `python -m examples.babylon.babylon_example` shows objects, camera presets and markers placed by clicking.

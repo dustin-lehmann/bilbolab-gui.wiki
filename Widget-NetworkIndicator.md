@@ -1,6 +1,6 @@
 # NetworkIndicator
 
-![NetworkIndicator](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets/NetworkIndicator.gif)
+![NetworkIndicator](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets/NetworkIndicator.gif?v=df391fe6)
 
 A Wi-Fi/network icon that shows whether a network is available; crossed out when not.
 
@@ -47,7 +47,7 @@ Register a function with `widget.callbacks.<name>.register(f)`, or wait for the 
 
 | Name | When | Arguments |
 |---|---|---|
-| `first_built` | — | — |
+| `first_built` | Once, when a browser shows the widget for the first time (it is built while visible). | No arguments. |
 
 ## Methods and properties
 

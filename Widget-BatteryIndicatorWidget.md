@@ -1,6 +1,6 @@
 # BatteryIndicatorWidget
 
-![BatteryIndicatorWidget](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets/BatteryIndicatorWidget.gif)
+![BatteryIndicatorWidget](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets/BatteryIndicatorWidget.gif?v=ea990bd3)
 
 A battery icon whose fill width and color show a charge level, with a percentage or voltage label.
 
@@ -52,7 +52,7 @@ Register a function with `widget.callbacks.<name>.register(f)`, or wait for the 
 
 | Name | When | Arguments |
 |---|---|---|
-| `first_built` | — | — |
+| `first_built` | Once, when a browser shows the widget for the first time (it is built while visible). | No arguments. |
 
 ## Methods and properties
 

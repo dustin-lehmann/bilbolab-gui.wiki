@@ -13,7 +13,7 @@ Options are given as keyword arguments and can be changed later with `widget.upd
 that the widget does not know is reported with a warning that names the widget, so a typing error does not
 pass silently. Every widget accepts `tooltip='...'`, shown after hovering for a moment or on a right-click.
 
-![Buttons](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets-buttons.jpg)
+![Buttons](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets-buttons.jpg?v=a6241396)
 
 ## Buttons
 
@@ -49,7 +49,7 @@ Their callbacks: `value_changed` (sliders, dial, input), `selection_changed` (se
 
 ## Displays
 
-![Displays](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets-displays.jpg)
+![Displays](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets-displays.jpg?v=ecab920d)
 
 | Widget | Use |
 |---|---|

@@ -1,6 +1,6 @@
 # LoadingIndicator
 
-![LoadingIndicator](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets/LoadingIndicator.gif)
+![LoadingIndicator](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets/LoadingIndicator.gif?v=b1f57cc4)
 
 A spinning ring that shows that something is in progress.
 
@@ -44,7 +44,7 @@ Register a function with `widget.callbacks.<name>.register(f)`, or wait for the 
 
 | Name | When | Arguments |
 |---|---|---|
-| `first_built` | — | — |
+| `first_built` | Once, when a browser shows the widget for the first time (it is built while visible). | No arguments. |
 
 ## Methods and properties
 
