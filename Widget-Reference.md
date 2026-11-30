@@ -65,6 +65,13 @@ Options all widgets share: [Common options](Widget-Common-Options).
 | <img src="https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets/Timeline.gif?v=85f2051f" width="220"> | [Timeline](Widget-Timeline) | A horizontal time strip that scrolls with time and shows single events as markers and phases as bars, with 'now' at the right edge. |
 | <img src="https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets/StateMachineWidget.gif?v=049feb99" width="220"> | [StateMachineWidget](Widget-StateMachineWidget) | Shows the states of any state machine as a row or column of colored circles with labels, highlights the current state and reports clicks on states reachable from it. |
 
+## Experiments
+
+| | Widget | |
+|---|---|---|
+|  | [ExperimentDesignerWidget](Widget-ExperimentDesignerWidget) | A node editor for experiments: actions (flow, timing, events, variables, logging and the actions of your robot or setup) connected on a canvas, with an action catalog, an inspector for parameters, variables and events, templates, undo and tabs. |
+|  | [ExperimentViewerWidget](Widget-ExperimentViewerWidget) | Shows the result of an experiment run: overview (id, status, duration, robot), action timeline and table, log, config/meta, and a sample plotter with plot presets. |
+
 ## Plots
 
 | | Widget | |
