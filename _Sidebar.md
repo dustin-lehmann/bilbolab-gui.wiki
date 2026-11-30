@@ -5,6 +5,7 @@
 - [Pages and categories](Pages-and-Categories)
 - [Widgets](Widgets)
 - [Widget reference](Widget-Reference)
+- [Your own widgets](Your-Own-Widgets)
 - [Layout](Layout)
 - [Callbacks, events and bindings](Callbacks-and-Bindings)
 - [Terminal and commands](Terminal-and-Commands)
