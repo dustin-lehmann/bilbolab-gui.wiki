@@ -77,7 +77,7 @@ Options all widgets share: [Common options](Widget-Common-Options).
 | | Widget | |
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets/MapWidget.gif?v=04b1e7b9" width="220"> | [MapWidget](Widget-MapWidget) | 2D canvas map in world coordinates (metres) with tiles, grid, zoom and pan, on which Python places and moves map objects; it runs its own WebSocket server. |
-| <img src="https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets/BabylonWidget.gif?v=39bcdc33" width="220"> | [BabylonWidget](Widget-BabylonWidget) | Widget that embeds a BabylonJS 3D scene; the scene itself is a separate BabylonVisualization object with its own WebSocket server, attached with set_babylon(). |
+| <img src="https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets/BabylonWidget.gif?v=6b520717" width="220"> | [BabylonWidget](Widget-BabylonWidget) | Widget that embeds a BabylonJS 3D scene; the scene itself is a separate BabylonVisualization object with its own WebSocket server, attached with set_babylon(). |
 
 ## Layout
 
