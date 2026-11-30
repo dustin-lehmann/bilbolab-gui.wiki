@@ -16,6 +16,7 @@ pip install git+https://github.com/dustin-lehmann/bilbolab-gui.git
 | | |
 |---|---|
 | [Getting started](Getting-Started) | install, the first page, how a GUI is structured |
+| [Pages and categories](Pages-and-Categories) | the parts of the GUI: categories, page grids, the bottom areas, the emergency button |
 | [Widgets](Widgets) | everything there is to put on a page |
 | [Layout](Layout) | the grid, and Stack, Tabs, Collapsible and Grid nodes |
 | [Callbacks, events and bindings](Callbacks-and-Bindings) | connecting widgets to your program; waiting for what happens |

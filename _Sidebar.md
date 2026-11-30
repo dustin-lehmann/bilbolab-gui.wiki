@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Getting started](Getting-Started)
+- [Pages and categories](Pages-and-Categories)
 - [Widgets](Widgets)
 - [Widget reference](Widget-Reference)
 - [Layout](Layout)
