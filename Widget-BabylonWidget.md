@@ -1,6 +1,6 @@
 # BabylonWidget
 
-![BabylonWidget](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets/BabylonWidget.gif?v=3467ca5d)
+![BabylonWidget](https://raw.githubusercontent.com/dustin-lehmann/bilbolab-gui/main/docs/images/widgets/BabylonWidget.gif?v=39bcdc33)
 
 Widget that embeds a BabylonJS 3D scene; the scene itself is a separate BabylonVisualization object with its own WebSocket server, attached with set_babylon().
 
